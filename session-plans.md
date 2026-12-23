@@ -1,6 +1,6 @@
 # Session plans
 
-These are the plans I prepared before each session. Adjust the timing and examples for your own group.
+I wrote these before each session. Change the timing and examples to fit your group.
 
 ## Gem Engineering 101 (45 minutes)
 
@@ -21,7 +21,7 @@ These are the plans I prepared before each session. Adjust the timing and exampl
 
 1. **Demo (15 minutes).** Ask Gemini about a YouTube seminar, check its claims against the video timestamps, and export the table to Google Docs.
 2. **Practice (35 minutes).** Students pick out the speaker's key arguments, check their accuracy, and write an action plan in Google Docs.
-3. **Check.** Treat the AI summary as a first draft. A person confirms it before it is final.
+3. **Check.** The AI summary is only a first draft, so read it against the video before you hand it in.
 
 ## GEMSIGHT-BIZ (50 minutes)
 
